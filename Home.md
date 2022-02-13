@@ -13,11 +13,11 @@ creating a Wordpress blog is an easy process that can take as little as 15 minut
 
 after creating your account and signing up for web hosting, it's time to install the wordpress software. In order to install the wordpress software follow these steps 
 
--Download the latest version of WordPress from wordpress.org
--Unzip the file and upload it to the public_html (or similar) directory
--Create MySQL Database and User
--Configure the wp-config.php file.
--Run the WordPress install
+- Download the latest version of WordPress from wordpress.org
+- Unzip the file and upload it to the public_html (or similar) directory
+- Create MySQL Database and User
+- Configure the wp-config.php file.
+- Run the WordPress install
 
 ### Themes 
  on wordpress there are many ways to customize the appearance of your blog. You can change your theme by going to your WordPress dashboard and clicking 
