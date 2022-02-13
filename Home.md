@@ -1,0 +1,27 @@
+Welcome to the How-To-Create-A-Wordpress-Blog wiki!
+
+# How To Create a Blog on Wordpress
+
+creating a Wordpress blog is an easy process that can take as little as 15 minutes. by following these simple tips you can create a blog on wordpress in no time 
+
+## Steps to create a blog
+-sign up for web hosting
+-pick a domain name
+-after logging in, write your first post
+- pick a theme 
+
+
+after creating your account and signing up for web hosting, it's time to install the wordpress software. In order to install the wordpress software follow these steps 
+
+-Download the latest version of WordPress from wordpress.org
+-Unzip the file and upload it to the public_html (or similar) directory
+-Create MySQL Database and User
+-Configure the wp-config.php file.
+-Run the WordPress install
+
+### Themes 
+ on wordpress there are many ways to customize the appearance of your blog. You can change your theme by going to your WordPress dashboard and clicking 
+ on Appearance » Themes after that click on the "add new" button. you can search from multiple free WordPress themes that are available in the official WordPress.org themes directory. You can sort by popular, latest, featured, as well as other feature filters also you can use the preview button to see how the design would look on your website.
+
+### Creating Your First Blog Post
+To write a blog post, click on the Posts » Add New menu in your WordPress dashboard. There will be an editor area where you can write your first blog post. Once you are done writing you can click on the publish button to make your post publicly available And thats it! you have now published your first blog post on wordpress.
