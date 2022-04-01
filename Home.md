@@ -1,12 +1,14 @@
 Welcome to the How-To-Create-A-Wordpress-Blog wiki!
 
+
+Creating a Wordpress blog is an easy process that can take as little as 15 minutes. by following these simple tips you can create a blog on wordpress in no time. 
+
 # How To Create a Blog on Wordpress
 
   * [Steps to create a blog](#steps-to-create-a-blog)
     + [Themes](#themes)
     + [Creating Your First Blog Post](#creating-your-first-blog-post)
 
-Creating a Wordpress blog is an easy process that can take as little as 15 minutes. by following these simple tips you can create a blog on wordpress in no time. 
 
 ## Steps to create a blog
 - sign up for web hosting
