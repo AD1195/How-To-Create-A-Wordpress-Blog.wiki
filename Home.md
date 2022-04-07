@@ -14,6 +14,8 @@ Creating a blog can be the first step to unlashing your creativity and sharing i
 ![](https://s.w.org/about/images/logos/wordpress-logo-stacked-rgb.png)
 
 
+
+
 ## Steps to create a blog
 - sign up for web hosting
 - pick a domain name
