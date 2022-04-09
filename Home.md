@@ -31,6 +31,17 @@ After creating your account and signing up for web hosting, it's time to install
 - Configure the wp-config.php file.
 - Run the WordPress install
 
+However if you do not want to self host your blog there is a way to start a free blog with wordpress.com
+
+- Go to WordPress.com
+-  Click on the “Get Started” button
+- Choose the type of website you want to create (blog, website, portfolio, or online store)
+- Select a theme
+- Enter the name of your site and choose the first free option
+- Choose the “Start with Free” option
+- Fill in the account info
+- Click on the “Create my account” button
+
 ### Themes 
  on wordpress there are many ways to customize the appearance of your blog. You can change your theme by going to your WordPress dashboard and clicking 
  on Appearance » Themes after that click on the "add new" button. you can search from multiple free WordPress themes that are available in the official WordPress.org themes directory. You can sort by popular, latest, featured, as well as other feature filters also you can use the preview button to see how the design would look on your website.
