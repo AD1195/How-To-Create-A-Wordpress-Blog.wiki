@@ -31,6 +31,7 @@ After creating your account and signing up for web hosting, it's time to install
 - Configure the wp-config.php file.
 - Run the WordPress install
 
+![](https://www.themessearch.com/img/free-blog.jpg)
 However if you do not want to self host your blog there is a way to start a free blog with wordpress.com
 
 - Go to WordPress.com
