@@ -43,8 +43,13 @@ However if you do not want to self host your blog there is a way to start a free
 - Click on the “Create my account” button
 
 ### Themes 
+
+Selecting a theme for your blog is important and is a great way to help you express yourself and remind the reader of the theme and content of your website. The theme will help set the tone of your blog, make it interesting and engaging for the readers and make it fun to read.
+
  on wordpress there are many ways to customize the appearance of your blog. You can change your theme by going to your WordPress dashboard and clicking 
  on Appearance » Themes after that click on the "add new" button. you can search from multiple free WordPress themes that are available in the official WordPress.org themes directory. You can sort by popular, latest, featured, as well as other feature filters also you can use the preview button to see how the design would look on your website.
+
+https://cdn.cyberchimps.com/wp-content/uploads/2022/02/wordpress-popular.jpg
 
 ### Creating Your First Blog Post
 To write a blog post, click on the Posts » Add New menu in your WordPress dashboard. There will be an editor area where you can write your first blog post. Once you are done writing you can click on the publish button to make your post publicly available And thats it! you have now published your first blog post on wordpress.
