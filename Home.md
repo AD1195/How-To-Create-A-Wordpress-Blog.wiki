@@ -25,7 +25,7 @@ Creating a blog can be the first step to unlashing your creativity and sharing i
 
 After creating your account and signing up for web hosting, it's time to install the wordpress software. In order to install the wordpress software follow these steps 
 
-- Download the latest version of WordPress from wordpress.org
+- Download the latest version of WordPress from [wordpress.org](https://wordpress.org/)
 - Unzip the file and upload it to the public_html (or similar) directory
 - Create MySQL Database and User
 - Configure the wp-config.php file.
@@ -55,4 +55,6 @@ The best option for a theme for your blog is to keep it simple as it keeps thing
 When you have found the theme that you like, bring your mouse to it, and it will show the Install button. Click on it and wait for the theme to be installed. After that, the install button will be replaced with an Activate button. You need to click on it in order to Activate the theme
 
 ### Creating Your First Blog Post
+https://www.wpbeginner.com/wp-content/uploads/2020/01/publishblogpost.png
+
 To write a blog post, click on the Posts » Add New menu in your WordPress dashboard. There will be an editor area where you can write your first blog post. Once you are done writing you can click on the publish button to make your post publicly available And thats it! you have now published your first blog post on wordpress.
