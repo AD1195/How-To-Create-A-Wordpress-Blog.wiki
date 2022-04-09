@@ -51,5 +51,8 @@ Selecting a theme for your blog is important and is a great way to help you expr
 
 ![](https://cdn.cyberchimps.com/wp-content/uploads/2022/02/wordpress-popular.jpg)
 
+The best option for a theme for your blog is to keep it simple as it keeps things less confusing for your readers.
+When you have found the theme that you like, bring your mouse to it, and it will show the Install button. Click on it and wait for the theme to be installed. After that, the install button will be replaced with an Activate button. You need to click on it in order to Activate the theme
+
 ### Creating Your First Blog Post
 To write a blog post, click on the Posts » Add New menu in your WordPress dashboard. There will be an editor area where you can write your first blog post. Once you are done writing you can click on the publish button to make your post publicly available And thats it! you have now published your first blog post on wordpress.
