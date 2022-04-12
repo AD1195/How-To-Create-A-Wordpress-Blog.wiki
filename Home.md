@@ -64,3 +64,5 @@ When you have found the theme that you like, bring your mouse to it, and it will
 To write a blog post, click on the Posts » Add New menu in your WordPress dashboard. There will be an editor area where you can write your first blog post. Once you are done writing you can click on the publish button to make your post publicly available And that's it! you have now published your first blog post on wordpress.
 
 Once you have written your first sample blog post, you may  want to add other elements on your website such as contact forms, galleries, sliders, email list, forums, etc. To add all these additional features, you need to use plugins. WordPress plugins are apps that allow you to add new features to your website (without writing any code). There are over 59,800 WordPress plugins available in the free WordPress plugin directory alone. This means there is a plugin to match your needs no matter what they are.
+
+Congratulations! you have learned how to create a blog on Wordpress.com.
