@@ -35,6 +35,8 @@ After creating your account and signing up for web hosting, it's time to install
 - Run the WordPress install
 
 ![](https://www.themessearch.com/img/free-blog.jpg)
+
+### Creating a free Blog
 However if you do not want to self host your blog there is a way to start a free blog with wordpress.com
 
 - Go to WordPress.com
