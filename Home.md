@@ -16,9 +16,9 @@ Creating a blog can be the first step to unlashing your creativity and sharing i
 ![](https://s.w.org/about/images/logos/wordpress-logo-stacked-rgb.png)
 
 
-
-
-## Steps to create a blog
+there are two different ways to start a wordpress blog, you can self host or start a free blog
+ 
+## Steps to create a self hosted blog
 - sign up for web hosting
 - pick a domain name
 - after logging in, write your first post
