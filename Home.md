@@ -20,7 +20,7 @@ Creating a blog can be the first step to unlashing your creativity and sharing i
 ## Steps to create a self hosted blog
 there are two different ways to start a wordpress blog, you can self host or start a free blog
 
-- sign up for web hosting
+- sign up for web hosting(there are sites like bluehost that help with that)
 - pick a domain name
 - after logging in, write your first post
 - pick a theme 
