@@ -18,7 +18,7 @@ Creating a blog can be the first step to unlashing your creativity and sharing i
 
  
 ## Steps to create a self hosted blog
-there are two different ways to start a wordpress blog, you can self host or start a free blog. A self hosted blog has less limitations than a free one. You will be able to run the blog the way you want install any plugins, run ads and monetize your blog in any way you want. In order to start a self hosted blog you should follow these steps: 
+There are two different ways to start a wordpress blog, you can self host or start a free blog. A self hosted blog has less limitations than a free one. You will be able to run the blog the way you want install any plugins, run ads and monetize your blog in any way you want. In order to start a self hosted blog you should follow these steps: 
 
 - sign up for web hosting(there are sites like bluehost that help with that)
 - pick a domain name
@@ -50,7 +50,7 @@ However if you do not want to self host your blog there is a way to start a free
 
 Selecting a theme for your blog is important and is a great way to help you express yourself and remind the reader of the theme and content of your website. The theme will help set the tone of your blog, make it interesting and engaging for the readers and make it fun to read.
 
- on wordpress there are many ways to customize the appearance of your blog. You can change your theme by going to your WordPress dashboard and clicking 
+ on Wordpress there are many ways to customize the appearance of your blog. You can change your theme by going to your WordPress dashboard and clicking 
  on Appearance » Themes after that click on the "add new" button. you can search from multiple free WordPress themes that are available in the official WordPress.org themes directory. You can sort by popular, latest, featured, as well as other feature filters also you can use the preview button to see how the design would look on your website.
 
 ![](https://cdn.cyberchimps.com/wp-content/uploads/2022/02/wordpress-popular.jpg)
