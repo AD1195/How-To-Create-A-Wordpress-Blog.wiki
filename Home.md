@@ -48,7 +48,7 @@ However if you do not want to self host your blog there is a way to start a free
 
 ### Themes 
 
-Selecting a theme for your blog is important and is a great way to help you express yourself and remind the reader of the theme and content of your website. The theme will help set the tone of your blog, make it interesting and engaging for the readers and make it fun to read.
+Selecting a theme for your blog is important and is a great way to help you express yourself and remind the reader of the content and essence of your website. The theme will help set the tone of your blog, make it interesting and engaging for the readers and make it fun to read.
 
  on Wordpress there are many ways to customize the appearance of your blog. You can change your theme by going to your WordPress dashboard and clicking 
  on Appearance » Themes after that click on the "add new" button. you can search from multiple free WordPress themes that are available in the official WordPress.org themes directory. You can sort by popular, latest, featured, as well as other feature filters also you can use the preview button to see how the design would look on your website.
