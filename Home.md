@@ -2,6 +2,7 @@ Welcome to the How-To-Create-A-Wordpress-Blog wiki!
 
 
 Creating a Wordpress blog is an easy process that can take as little as 15 minutes. by following these simple tips you can create a blog on wordpress in no time. 
+Creating a blog can be the first step to unlashing your creativity and sharing it with the world. with a blog you can express your thoughts and opinioms on a variety of topics and develop a following based on it. Wordpress is a website that can help you start your first blog and share your thoughts with peopled around the world.
 
 # How To Create a Blog on Wordpress
 
@@ -9,7 +10,7 @@ Creating a Wordpress blog is an easy process that can take as little as 15 minut
     + [Themes](#themes)
     + [Creating Your First Blog Post](#creating-your-first-blog-post)
 
-Creating a blog can be the first step to unlashing your creativity and sharing it with the world. with a blog you can express your thoughts and opinioms on a variety of topics and develop a following based on it. Wordpress is a website that can help you start your first blog and share your thoughts with peopled around the world.
+
 
 ![](https://s.w.org/about/images/logos/wordpress-logo-stacked-rgb.png)
 
